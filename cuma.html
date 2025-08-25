@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo Display CSS</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      h2 {
+        margin-top: 40px;
+      }
+      .demo {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+      .box {
+        background: steelblue;
+        color: white;
+        padding: 10px;
+        margin: 5px;
+        border-radius: 6px;
+      }
+
+      /* Inline special style biar keliatan */
+      .inline .box {
+        display: inline;
+      }
+
+      .inline-block .box {
+        display: inline-block;
+        width: 100px;
+      }
+
+      .block .box {
+        display: block;
+      }
+
+      .flex {
+        display: flex;
+        gap: 10px;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Demo Perbedaan Display</h1>
+
+    <h2>1. Block (setiap elemen ambil 1 baris penuh)</h2>
+    <div class="demo block">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+    </div>
+
+    <h2>2. Inline (nempel dalam 1 baris, ga bisa atur width/height)</h2>
+    <div class="demo inline">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+    </div>
+
+    <h2>3. Inline-block (nempel, tapi bisa diatur width/height)</h2>
+    <div class="demo inline-block">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+    </div>
+
+    <h2>4. Flex (lebih fleksibel, gampang diatur align & spacing)</h2>
+    <div class="demo flex">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+    </div>
+
+    <h2>5. Grid (layout baris × kolom)</h2>
+    <div class="demo grid">
+      <div class="box">Box 1</div>
+      <div class="box">Box 2</div>
+      <div class="box">Box 3</div>
+      <div class="box">Box 4</div>
+      <div class="box">Box 5</div>
+      <div class="box">Box 6</div>
+    </div>
+  </body>
+</html>
